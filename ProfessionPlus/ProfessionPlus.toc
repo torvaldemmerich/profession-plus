@@ -1,0 +1,16 @@
+## Interface: 30300
+## Title: Profession Plus
+## Notes: Every Leatherworking recipe on Conquest of Azeroth, where it comes from, and what your favorites need.
+## Version: 0.1.0
+## SavedVariables: ProfessionPlusDB
+## SavedVariablesPerCharacter: ProfessionPlusCharDB
+
+Core.lua
+Theme.lua
+Data.lua
+Recipes.lua
+Ui\Widgets.lua
+Ui\Recipes.lua
+Ui\Favorites.lua
+Ui\Main.lua
+Ui\Minimap.lua
